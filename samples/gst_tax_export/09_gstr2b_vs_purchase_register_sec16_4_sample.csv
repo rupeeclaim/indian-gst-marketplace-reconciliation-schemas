@@ -1,0 +1,5 @@
+supplier_gstin,invoice_no,invoice_date,gstr2b_itc_inr,books_claimed_itc_inr,itc_status
+29AAACB2100P1Z3,INV/26-27/0891,2026-07-14,4850,0,In GSTR-2B Only - Unclaimed Eligible ITC
+27AADCS9912K1Z9,MH-2026-4412,2026-08-22,9200,7400,Short Claimed in Books / GSTR-3B
+33AABCT4451L1Z1,TN/0992,2026-09-05,3180,0,Debit Note Sec 16(4) Unclaimed
+29AAACB2100P1Z3,INV/26-27/1120,2026-10-18,6420,0,In GSTR-2B Only - Ready for Next GSTR-3B

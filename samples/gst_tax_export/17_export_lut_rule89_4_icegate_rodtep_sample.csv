@@ -1,0 +1,4 @@
+shipping_bill_no,sb_date,fob_value_inr,unclaimed_lut_itc_inr,rodtep_scrip_inr,status
+SB-7712904,2026-06-14,845000,28400,10140,EGM Filed - RoDTEP e-Scrip Not Generated on ICEGATE
+SB-7798112,2026-08-03,1240000,41200,14880,Rule 89(4) RFD-01 Unfiled Within 2-Year Sec 54 Window
+SB-7845009,2026-09-21,560000,16900,6720,Scroll Ready - Generate & Transfer ICEGATE e-Scrip

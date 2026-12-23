@@ -1,0 +1,6 @@
+order_id,sku,expected_fee_inr,charged_fee_inr,reimbursement_due_inr,issue_type
+405-8812301-1122334,SKU-KURTI-COTTON-M,68,114,0,EasyShip Weight Overcharge (480g billed in 2kg slab)
+405-8812301-4455667,SKU-BEDSHEET-KING,142,228,0,FBA Pick-Pack & Weight Slab Drift
+405-8812301-7788990,SKU-MIXER-750W,0,0,2850,FBA Warehouse Lost - Uncredited Past 45 Days
+405-8812301-9900112,SKU-LAMP-LED-WARM,85,129,640,Customer Return Damaged - SAFE-T Claim Eligible
+405-8812301-3344556,SKU-TSHIRT-POLO-L,55,95,0,Referral Fee Category Rate Drift (14% vs 8.5%)

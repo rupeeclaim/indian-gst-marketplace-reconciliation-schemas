@@ -1,0 +1,5 @@
+po_number,platform,dispatched_qty,grn_accepted_qty,unit_landing_inr,debit_note_penalty_inr
+BLK-PO-2026-8812,Blinkit,240,216,145,1200
+ZEP-MH-2026-4410,Zepto,500,475,92,850
+SWG-IM-2026-1904,Swiggy Instamart,180,165,210,0
+BLK-PO-2026-9045,Blinkit,300,288,160,950

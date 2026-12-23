@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Indian GST, Income Tax & Marketplace Reconciliation CSV/JSON Schemas (2026-2027)",
+  "publisher": "https://rupeeclaim.in",
+  "datasets": [
+    {
+      "id": "amazon-audit",
+      "live_validator": "https://rupeeclaim.in/amazon-audit",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-amazon-flat-file-v2-auditor",
+      "required_columns": [
+        "order_id",
+        "sku",
+        "expected_fee_inr",
+        "charged_fee_inr",
+        "reimbursement_due_inr",
+        "issue_type"
+      ]
+    },
+    {
+      "id": "meesho-flipkart-audit",
+      "live_validator": "https://rupeeclaim.in/meesho-flipkart-audit",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-meesho-rto-flipkart-spf-scanner",
+      "required_columns": [
+        "sub_order_id",
+        "portal",
+        "return_type",
+        "days_since_return",
+        "claim_value_inr",
+        "spf_status"
+      ]
+    },
+    {
+      "id": "qcom-deduction-audit",
+      "live_validator": "https://rupeeclaim.in/qcom-deduction-audit",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-quick-commerce-short-grn-auditor",
+      "required_columns": [
+        "po_number",
+        "platform",
+        "dispatched_qty",
+        "grn_accepted_qty",
+        "unit_landing_inr",
+        "debit_note_penalty_inr"
+      ]
+    },
+    {
+      "id": "ecom-tcs-tds-audit",
+      "live_validator": "https://rupeeclaim.in/ecom-tcs-tds-audit",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-194o-tds-gst-tcs-matcher",
+      "required_columns": [
+        "portal_gstin_tan",
+        "quarter",
+        "deducted_in_settlement_inr",
+        "credited_in_portal_inr",
+        "tax_type"
+      ]
+    },
+    {
+      "id": "courier-weight-audit",
+      "live_validator": "https://rupeeclaim.in/courier-weight-audit",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-courier-weight-dispute-scanner",
+      "required_columns": [
+        "awb_number",
+        "courier",
+        "sku_actual_kg",
+        "billed_kg",
+        "expected_freight_inr",
+        "billed_freight_inr"
+      ]
+    },
+    {
+      "id": "myntra-ajio-audit",
+      "live_validator": "https://rupeeclaim.in/myntra-ajio-audit",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-myntra-ajio-settlement-reconciler",
+      "required_columns": [
+        "packet_id",
+        "portal",
+        "expected_net_payout_inr",
+        "actual_utr_payout_inr",
+        "deduction_reason"
+      ]
+    },
+    {
+      "id": "swiggy-zomato-payout",
+      "live_validator": "https://rupeeclaim.in/swiggy-zomato-payout",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-swiggy-zomato-payout-auditor",
+      "required_columns": [
+        "order_id",
+        "aggregator",
+        "expected_kitchen_net_inr",
+        "settled_net_inr",
+        "variance_type"
+      ]
+    },
+    {
+      "id": "gateway-cod-audit",
+      "live_validator": "https://rupeeclaim.in/gateway-cod-audit",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-shopify-gateway-cod-remittance-auditor",
+      "required_columns": [
+        "shopify_order",
+        "channel",
+        "order_collectible_inr",
+        "utr_settled_inr",
+        "leakage_reason"
+      ]
+    },
+    {
+      "id": "gst-itc-audit",
+      "live_validator": "https://rupeeclaim.in/gst-itc-audit",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-gstr-2b-lost-itc-scanner",
+      "required_columns": [
+        "supplier_gstin",
+        "invoice_no",
+        "invoice_date",
+        "gstr2b_itc_inr",
+        "books_claimed_itc_inr",
+        "itc_status"
+      ]
+    },
+    {
+      "id": "msme-43bh-cliff",
+      "live_validator": "https://rupeeclaim.in/msme-43bh-cliff",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-msme-section-43bh-cliff-calculator",
+      "required_columns": [
+        "vendor_name",
+        "udyam_category",
+        "has_written_agreement",
+        "days_outstanding_mar31",
+        "unpaid_principal_inr",
+        "effective_tax_rate_pct"
+      ]
+    },
+    {
+      "id": "gst-notice-rescue",
+      "live_validator": "https://rupeeclaim.in/gst-notice-rescue",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-gst-drc-01b-01c-notice-rescue-kit",
+      "required_columns": [
+        "return_period",
+        "notice_form",
+        "portal_reference_inr",
+        "filed_gstr3b_inr",
+        "reconciled_reason"
+      ]
+    },
+    {
+      "id": "gst-rcm-self-invoice",
+      "live_validator": "https://rupeeclaim.in/gst-rcm-self-invoice",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-gst-rcm-self-invoice-validator",
+      "required_columns": [
+        "voucher_no",
+        "expense_head",
+        "vendor_registered",
+        "taxable_expense_inr",
+        "rcm_rate_pct",
+        "rcm_paid_inr"
+      ]
+    },
+    {
+      "id": "gst-ims-reconciler",
+      "live_validator": "https://rupeeclaim.in/gst-ims-reconciler",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-gst-ims-bulk-action-guard",
+      "required_columns": [
+        "supplier_gstin",
+        "doc_no",
+        "doc_type",
+        "ims_tax_inr",
+        "erp_match_status",
+        "recommended_ims_action"
+      ]
+    },
+    {
+      "id": "gst-rule-37-37a",
+      "live_validator": "https://rupeeclaim.in/gst-rule-37-37a",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-gst-rule-37-37a-itc-reclaim-tracker",
+      "required_columns": [
+        "supplier_gstin",
+        "invoice_no",
+        "earlier_reversed_itc_inr",
+        "trigger_cleared",
+        "reclaim_eligible_inr"
+      ]
+    },
+    {
+      "id": "gstr1-einvoice-audit",
+      "live_validator": "https://rupeeclaim.in/gstr1-einvoice-audit",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-gstr1-irp-einvoice-auditor",
+      "required_columns": [
+        "sales_inv_no",
+        "inv_date",
+        "irn_status",
+        "erp_tax_inr",
+        "gstr1_auto_tax_inr",
+        "issue_detected"
+      ]
+    },
+    {
+      "id": "tds-traces-validator",
+      "live_validator": "https://rupeeclaim.in/tds-traces-validator",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-bulk-tds-traces-challan-validator",
+      "required_columns": [
+        "deductee_pan",
+        "section",
+        "amount_paid_inr",
+        "tds_required_inr",
+        "tds_booked_inr",
+        "unconsumed_challan_inr"
+      ]
+    },
+    {
+      "id": "export-refund-rodtep",
+      "live_validator": "https://rupeeclaim.in/export-refund-rodtep",
+      "guide": "https://rupeeclaim.in/blog/how-to-use-export-lut-refund-rodtep-finder",
+      "required_columns": [
+        "shipping_bill_no",
+        "sb_date",
+        "fob_value_inr",
+        "unclaimed_lut_itc_inr",
+        "rodtep_scrip_inr",
+        "status"
+      ]
+    }
+  ]
+}

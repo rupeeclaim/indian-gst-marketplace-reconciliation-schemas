@@ -1,0 +1,5 @@
+shopify_order,channel,order_collectible_inr,utr_settled_inr,leakage_reason
+#IND-10452,Delhivery COD,1899,0,Delivered 16 Days Ago - Missing from COD CRF UTR
+#IND-10489,Razorpay Prepaid,3499,3360,3.5% International/Corporate MDR Billed on Domestic Card
+#IND-10511,Shiprocket COD,1299,0,Delivered in Tracking - Unremitted in Bank Ledger
+#IND-10540,Cashfree Prepaid,2499,2410,Chargeback Hold Retained Past Resolution Date

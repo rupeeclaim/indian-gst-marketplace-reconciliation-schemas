@@ -1,0 +1,5 @@
+order_id,aggregator,expected_kitchen_net_inr,settled_net_inr,variance_type
+SWG-188920331,Swiggy,410,185,Customer Refund Penalty Charged Despite Handover OTP
+ZMT-990231445,Zomato,680,520,Promo Discount Billed 100% to Kitchen vs 50-50 Cap
+SWG-188924119,Swiggy,920,740,Base Commission Billed at 24% vs Signed 18% Slab
+ZMT-990238901,Zomato,540,210,Spillage Deduction Applied Without Timestamped Photo

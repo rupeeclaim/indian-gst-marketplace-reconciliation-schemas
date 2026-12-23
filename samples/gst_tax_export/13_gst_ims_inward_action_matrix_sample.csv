@@ -1,0 +1,5 @@
+supplier_gstin,doc_no,doc_type,ims_tax_inr,erp_match_status,recommended_ims_action
+29AABCU9603R1ZM,SI-2026-9910,Invoice,14200,Goods In Transit - GRN Next Month,Keep PENDING
+27AAACP3312M1Z5,CN-2026-104,Credit Note,6800,Unrecognized Discount Note,Review Before REJECT (Impacts Supplier 3B)
+36AADCM7781H1Z2,INV-88321,Invoice,9450,Wrong Buyer GSTIN Punched by Vendor,REJECT Before 14th GSTR-2B Gen
+29AABCU9603R1ZM,SI-2026-9945,Invoice,4100,Matched with Tally & GRN,ACCEPT

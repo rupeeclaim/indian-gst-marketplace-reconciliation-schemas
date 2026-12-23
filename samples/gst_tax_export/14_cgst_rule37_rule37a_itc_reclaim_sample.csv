@@ -1,0 +1,4 @@
+supplier_gstin,invoice_no,earlier_reversed_itc_inr,trigger_cleared,reclaim_eligible_inr
+29AAECS1209N1Z4,INV-25-7712,18400,Rule 37 Vendor Paid via Bank UTR on 2026-11-18,18400
+24AABCF9901K1Z8,GJ/25-26/410,12650,Rule 37A Supplier Subsequently Filed Pending GSTR-3B,12650
+33AAACD8812R1Z1,CHN-26-119,8900,Partial 60% Retention Bill Settled,5340

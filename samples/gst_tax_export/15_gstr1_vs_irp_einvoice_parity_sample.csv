@@ -1,0 +1,4 @@
+sales_inv_no,inv_date,irn_status,erp_tax_inr,gstr1_auto_tax_inr,issue_detected
+SI/26-27/2201,2026-11-28,IRN Not Generated,16200,0,B2B Supply Missing IRN Within 30-Day IRP Window
+SI/26-27/2144,2026-11-10,Cancelled in ERP Only,9800,9800,Still Active in GSTR-1 (>24hr IRP Cancel Missed)
+SI/26-27/2189,2026-11-19,Active IRN,22400,18400,IRP Auto-Population Tax Variance vs ERP Sales Register

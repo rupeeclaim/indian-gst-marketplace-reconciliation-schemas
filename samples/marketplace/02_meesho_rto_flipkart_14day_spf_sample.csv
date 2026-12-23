@@ -1,0 +1,6 @@
+sub_order_id,portal,return_type,days_since_return,claim_value_inr,spf_status
+OD3299100219901,Flipkart,Customer Return - Wrong Item Swap,11,1450,Unclaimed - 3 Days Left in Typical 14-Day SPF Window
+OD3299100219988,Flipkart,Damaged in Transit Return,9,2190,Unclaimed - Eligible for SPF Ticket
+MSH_99812031_1,Meesho,Courier RTO - Not Received at Warehouse,24,780,Overdue - Missing Bank UTR Credit
+MSH_99812099_2,Meesho,Wrong Product Returned in Polybag,7,1120,Unclaimed - Attach Overhead Unboxing Video
+OD3299100220412,Flipkart,Missing Accessory Return,12,890,Unclaimed - Urgent SPF Filing Required

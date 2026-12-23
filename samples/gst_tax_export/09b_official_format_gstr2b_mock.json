@@ -1,0 +1,53 @@
+{
+  "data": {
+    "gstin": "29AABCT0000A1Z5",
+    "rtnprd": "102026",
+    "version": "1.0",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "29AAACB2100P1Z3",
+          "trdnm": "SAMPLE INDUSTRIAL COMPONENTS PVT LTD",
+          "inv": [
+            {
+              "inum": "INV/26-27/0891",
+              "dt": "14-07-2026",
+              "val": 31796,
+              "txval": 26946,
+              "igst": 0,
+              "cgst": 2425,
+              "sgst": 2425,
+              "itcavl": "Y"
+            },
+            {
+              "inum": "INV/26-27/1120",
+              "dt": "18-10-2026",
+              "val": 42086,
+              "txval": 35666,
+              "igst": 6420,
+              "cgst": 0,
+              "sgst": 0,
+              "itcavl": "Y"
+            }
+          ]
+        },
+        {
+          "ctin": "27AADCS9912K1Z9",
+          "trdnm": "SAMPLE CLUB MEMBERSHIP SERVICES",
+          "inv": [
+            {
+              "inum": "MH-2026-9001",
+              "dt": "11-10-2026",
+              "val": 11800,
+              "txval": 10000,
+              "igst": 1800,
+              "cgst": 0,
+              "sgst": 0,
+              "itcavl": "N"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

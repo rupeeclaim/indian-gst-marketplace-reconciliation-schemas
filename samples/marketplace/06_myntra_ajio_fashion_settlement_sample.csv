@@ -1,0 +1,5 @@
+packet_id,portal,expected_net_payout_inr,actual_utr_payout_inr,deduction_reason
+MYN-PKT-778102,Myntra,1240,890,Unapproved Coupon Share & Duplicate Reverse Freight
+AJIO-ORD-445019,Ajio,1850,0,Delivered > 35 Days - Missing from UTR Advice
+MYN-PKT-778490,Myntra,960,610,QC Refurbishment Fee Deducted Without Image Evidence
+AJIO-ORD-445882,Ajio,2340,1790,Margin Applied at 38% vs Contracted 30%

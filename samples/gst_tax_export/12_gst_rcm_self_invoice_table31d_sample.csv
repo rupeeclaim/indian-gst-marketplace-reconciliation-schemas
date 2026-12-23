@@ -1,0 +1,5 @@
+voucher_no,expense_head,vendor_registered,taxable_expense_inr,rcm_rate_pct,rcm_paid_inr
+EXP-26-401,GTA Road Freight (Unregistered),No,84000,5,0
+EXP-26-418,Advocate Legal Retainer,No,45000,18,0
+EXP-26-455,Security Manpower (Non-Body Corporate),No,62000,18,5580
+EXP-26-492,Foreign Cloud / SaaS Import of Service,No,38000,18,0
